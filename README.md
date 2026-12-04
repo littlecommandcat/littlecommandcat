@@ -11,14 +11,19 @@
 
 ### Skills
 
-<p align="left">
+<p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=py,js,nodejs,cpp,ruby,githubactions,flask,fastapi,css,html,cloudflare,vercel,vscode&theme=dark" />
+    <img src="https://skillicons.dev/icons?i=py,js,ts,nodejs,cpp,go,rust&theme=dark" />
   </a>
 </p>
 
-- **Libraries / Frameworks:** NumPy, Pillow, Flask, FastAPI, SlowAPI, Discord.py, Tkinter, LavaLyra
-- **Tools:** VS Code, Dev-C++, Notepad++
+### Frameworks
+
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=flask,fastapi,astro,react&theme=dark" />
+  </a>
+</p>
 
 ---
 
@@ -30,8 +35,10 @@
 
 ---
 
-### Connect with me
+### Contact with me
 
-- **GitHub:** [@littlecommandcat](https://github.com/littlecommandcat)
-- **Discord Server:** [喵喵的窩](https://discord.gg/2hMVBxuBrQ)
-- **Discord Bot:** [小喵喵 Invite](https://discord.com/oauth2/authorize?client_id=1144161789832069141)
+Bot:         https://bot.cmdcat.com
+
+Dc:          https://dc.cmdcat.com
+
+PersonalWeb: https://cmdcat.com
