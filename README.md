@@ -3,8 +3,9 @@
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/littlecommandcat/littlecommandcat/output/stats.svg" alt="littlecommandcat's GitHub stats" height="165" />
-  <img src="https://raw.githubusercontent.com/littlecommandcat/littlecommandcat/output/top-langs.svg" alt="Top Langs" height="165" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=littlecommandcat&theme=holi" alt="Stats" height="165" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=littlecommandcat&theme=holi" alt="Top Langs by Repo" height="165" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=littlecommandcat&theme=holi" alt="Top Langs by Commit" height="165" />
 </p>
 
 ---
@@ -25,6 +26,25 @@
   </a>
 </p>
 
+### Organizations
+
+<table align="center">
+  <tr>
+    <td align="center">
+      <h3><a href="https://github.com/Golalink-Devs">Golalink-Devs</a></h3>
+      <a href="https://github.com/Golalink-Devs">
+        <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=golalink-devs&theme=holi" alt="Golalink-Devs Languages">
+      </a>
+    </td>
+    <td align="center">
+      <h3><a href="https://github.com/dashboard-tw">DashboardTw</a></h3>
+      <a href="https://github.com/dashboard-tw">
+        <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=dashboard-tw&theme=holi" alt="DashboardTw Languages">
+      </a>
+    </td>
+  </tr>
+</table>
+
 ---
 
 ### Contribution Snake
@@ -35,7 +55,7 @@
 
 ---
 
-### Contact with me
+### Links
 
 Bot:         https://bot.cmdcat.com
 
