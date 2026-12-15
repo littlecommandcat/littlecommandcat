@@ -6,6 +6,7 @@
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=littlecommandcat&theme=holi" alt="Stats" height="165" />
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=littlecommandcat&theme=holi" alt="Top Langs by Repo" height="165" />
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=littlecommandcat&theme=holi" alt="Top Langs by Commit" height="165" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=littlecommandcat&theme=dark" alt="Streak Stats" />
 </p>
 
 ---
