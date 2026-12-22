@@ -53,13 +53,3 @@
 <p align="center">
   <img src="https://raw.githubusercontent.com/littlecommandcat/littlecommandcat/output/github-contribution-grid-snake.svg" alt="snake" width="100%" />
 </p>
-
----
-
-### Links
-
-Bot:         https://bot.cmdcat.com
-
-Dc:          https://dc.cmdcat.com
-
-PersonalWeb: https://cmdcat.com
